@@ -368,7 +368,7 @@ function initCarousel(initialProjectId = null) {
     });
 
     // Mobile swipe navigation.
-    track.addEventListener(
+    carousel.addEventListener(
       "touchstart",
       (event) => {
         if (event.touches.length !== 1) return;
@@ -382,7 +382,7 @@ function initCarousel(initialProjectId = null) {
       { passive: true },
     );
 
-    track.addEventListener(
+    carousel.addEventListener(
       "touchmove",
       (event) => {
         if (!touchActive || event.touches.length !== 1) return;
@@ -396,7 +396,7 @@ function initCarousel(initialProjectId = null) {
       { passive: false },
     );
 
-    track.addEventListener("touchend", () => {
+    carousel.addEventListener("touchend", () => {
       if (!touchActive) return;
       if (Math.abs(touchDeltaX) > Math.abs(touchDeltaY) && Math.abs(touchDeltaX) >= swipeThreshold) {
         move(touchDeltaX > 0 ? -1 : 1);
@@ -404,7 +404,7 @@ function initCarousel(initialProjectId = null) {
       touchActive = false;
     });
 
-    track.addEventListener("touchcancel", () => {
+    carousel.addEventListener("touchcancel", () => {
       touchActive = false;
     });
 

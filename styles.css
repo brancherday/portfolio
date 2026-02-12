@@ -633,10 +633,43 @@ main {
     justify-content: center;
   }
 
+  .project-carousel {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    grid-template-areas:
+      "track track track"
+      "prev . next";
+    row-gap: 0.9rem;
+    align-items: center;
+  }
+
+  .project-track {
+    grid-area: track;
+  }
+
   .carousel-btn {
+    position: static;
+    transform: none;
     width: 40px;
     height: 40px;
     font-size: 1.2rem;
+    z-index: 3;
+  }
+
+  .carousel-btn:hover {
+    transform: none;
+  }
+
+  .carousel-btn.prev {
+    grid-area: prev;
+    justify-self: start;
+    left: auto;
+  }
+
+  .carousel-btn.next {
+    grid-area: next;
+    justify-self: end;
+    right: auto;
   }
 
   .project-track {
