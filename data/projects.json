@@ -1,0 +1,139 @@
+[
+  {
+    "id": "surface-of-fluids",
+    "title": "Surface of Fluids",
+    "meta": "C++ · OpenGL Compute Shaders · Real-time Fluid Rendering",
+    "description": "Implemented a GPU-accelerated real-time particle-fluid surface reconstruction algorithm based on the adaptive ray marching approach from Wu et al. (2022), using C++, OpenGL compute shaders, and the SPlisHSPlasH physics library.",
+    "tags": ["C++", "OpenGL", "Compute Shaders", "Ray Marching", "SPlisHSPlasH"],
+    "video": {
+      "embed": "https://www.youtube-nocookie.com/embed/DrNxLLyILFI?rel=0",
+      "title": "Surface of Fluids demo",
+      "buttonUrl": "https://youtu.be/DrNxLLyILFI"
+    },
+    "screens": [
+      {"src": "assets/screens/surface-of-fluids/screen1.png", "alt": "Surface of Fluids screenshot 1"},
+      {"src": "assets/screens/surface-of-fluids/screen2.png", "alt": "Surface of Fluids screenshot 2"},
+      {"src": "assets/screens/surface-of-fluids/screen3.png", "alt": "Surface of Fluids screenshot 3"},
+      {"src": "assets/screens/surface-of-fluids/screen4Aniso.png", "alt": "Surface of Fluids screenshot 4"},
+      {"src": "assets/screens/surface-of-fluids/screen5.png", "alt": "Surface of Fluids screenshot 5"},
+      {"src": "assets/screens/surface-of-fluids/screen6.png", "alt": "Surface of Fluids screenshot 6"}
+    ],
+    "code": {
+      "copy": "Built a 3D density mask via particle-to-volume convolution for empty-space skipping, improved ray entry with classified particle depth maps, reduced rays per frame using adaptive tile resolution from depth variation, and improved shading with adaptive normal blending (screen-space depth normals + object-space particle normals).",
+      "actions": [
+        {"label": "Code", "url": "https://github.com/brancherday", "style": "solid"},
+        {"label": "Video", "url": "https://youtu.be/DrNxLLyILFI", "style": "ghost"}
+      ]
+    }
+  },
+  {
+    "id": "marching-cubes-fluid",
+    "title": "Fluid Surface Reconstruction (Marching Cubes)",
+    "meta": "C++ · OpenGL · Marching Cubes",
+    "description": "Implemented Marching Cubes surface extraction (based on Paul Bourke's polygonise), converting scalar density fields into triangle meshes at a selected iso-surface threshold. Reconstructed fluid surfaces from particle data by generating an implicit density field and extracting watertight meshes suitable for real-time rendering.",
+    "tags": ["C++", "OpenGL", "Marching Cubes"],
+    "video": {
+      "embed": "https://www.youtube-nocookie.com/embed/4hcL5eJP-1g?rel=0",
+      "title": "Marching Cubes project demo",
+      "buttonUrl": "https://youtu.be/4hcL5eJP-1g"
+    },
+    "screens": [
+      {"src": "assets/screens/marching-cubes-fluid/screen1.png", "alt": "Marching Cubes fluid surface screenshot 1"},
+      {"src": "assets/screens/marching-cubes-fluid/screen2.png", "alt": "Marching Cubes fluid surface screenshot 2"},
+      {"src": "assets/screens/marching-cubes-fluid/screen3.png", "alt": "Marching Cubes fluid surface screenshot 3"}
+    ],
+    "code": {
+      "copy": "Produced smooth, stable geometry by interpolating edge intersections and computing normals from scalar-field gradients, which improved surface consistency and shading quality across dynamic fluid motion.",
+      "actions": [
+        {"label": "Code", "url": "https://github.com/brancherday", "style": "solid"},
+        {"label": "Video", "url": "https://youtu.be/4hcL5eJP-1g", "style": "ghost"}
+      ]
+    }
+  },
+  {
+    "id": "courtyard-scene-opengl",
+    "title": "Courtyard Scene Renderer",
+    "meta": "C++ · OpenGL",
+    "description": "Designed a real-time OpenGL rendering pipeline with dynamic lighting, normal mapping, fog effects, and skybox rendering. Built a scene graph with hierarchical transform propagation and implemented depth-sorted transparency queues for consistent blending.",
+    "tags": ["C++", "OpenGL", "Real-time Rendering"],
+    "video": {
+      "embed": "https://www.youtube-nocookie.com/embed/zgdorD5WfUc?rel=0",
+      "title": "Courtyard Scene demo",
+      "buttonUrl": "https://youtu.be/zgdorD5WfUc"
+    },
+    "screens": [
+      {"src": "assets/screens/courtyard-scene-opengl/screen1.png", "alt": "Courtyard scene screenshot 1"},
+      {"src": "assets/screens/courtyard-scene-opengl/screen2.png", "alt": "Courtyard scene screenshot 2"}
+    ],
+    "code": {
+      "copy": "Implemented stencil-buffer-based object picking and assigned predefined animations at spawn time, enabling interactive scene elements without breaking render-order correctness.",
+      "actions": [
+        {"label": "Code", "url": "https://cent.felk.cvut.cz/courses/PGR/archives/2024-2025/S-FEL/nikolgri/", "style": "solid"},
+        {"label": "Video", "url": "https://youtu.be/zgdorD5WfUc", "style": "ghost"}
+      ]
+    }
+  },
+  {
+    "id": "java-railway-simulator",
+    "title": "Java Railway Simulator",
+    "meta": "Java · JavaFX · MVC",
+    "description": "Developed a railway simulator in Java using JavaFX based on MVC. Users create or load network simulations, with trains running in their own threads and passengers using A* for routing.",
+    "tags": ["Java", "Multithreading", "A*"],
+    "video": {
+      "embed": "https://www.youtube-nocookie.com/embed/aVLk3_vumko?rel=0",
+      "title": "Java Railway Simulator walkthrough"
+    },
+    "screens": [
+      {"src": "assets/screens/java-railway-simulator/screen1.jpg", "alt": "Java Railway Simulator screenshot"},
+      {"src": "assets/screens/java-railway-simulator/screen2.jpg", "alt": "Java Railway Simulator map"}
+    ],
+    "code": {
+      "copy": "Full repository and documentation are available on GitHub.",
+      "actions": [
+        {"label": "Code", "url": "https://github.com/brancherday/railway-simulator-java", "style": "solid"}
+      ]
+    }
+  },
+  {
+    "id": "unity-game",
+    "title": "Unity Game",
+    "meta": "Unity · 2D Adventure Quest",
+    "description": "Collaborated in a team of four to create a Unity-based top-down RPG game. Designed game levels and story, developed a dialogue system with fighting and quest mechanics, and implemented non-trivial puzzles with a time-traveling mechanic.",
+    "tags": ["Unity", "Quest Design", "Narrative"],
+    "video": {
+      "embed": "https://www.youtube-nocookie.com/embed/JJnJ9HNXLGg?rel=0",
+      "title": "Unity game gameplay"
+    },
+    "screens": [
+      {"src": "assets/screens/unity-game/screen1.jpg", "alt": "Unity game screenshot"}
+    ],
+    "code": {
+      "copy": "Full project including source files is available via the team page.",
+      "actions": [
+        {"label": "Code", "url": "https://cent.felk.cvut.cz/courses/39HRY/archives/2022-2023/team02", "style": "solid"},
+        {"label": "Play Game", "url": "https://cent.felk.cvut.cz/courses/39HRY/archives/2022-2023/team02/web-bin/index.html", "style": "ghost"}
+      ]
+    }
+  },
+  {
+    "id": "pacman-like-game",
+    "title": "Pacman-like Game",
+    "meta": "C / Assembly · Embedded",
+    "description": "A Pacman-like game built by a team of two on the MZ_APO board. The code handles graphics, player movement, and collision detection under embedded hardware constraints.",
+    "tags": ["C", "Assembly", "Embedded"],
+    "video": {
+      "embed": "https://www.youtube-nocookie.com/embed/gMoPd6Hc1Hk?rel=0",
+      "title": "Pacman-like game demo"
+    },
+    "screens": [
+      {"src": "assets/screens/pacman-like-game/screen1.jpg", "alt": "Pacman-like game screenshot"},
+      {"src": "assets/screens/pacman-like-game/screen2.jpg", "alt": "Pacman-like game board"}
+    ],
+    "code": {
+      "copy": "Source code is hosted on GitLab for the embedded project.",
+      "actions": [
+        {"label": "Code", "url": "https://gitlab.fel.cvut.cz/hliavhan/pacmeeeh", "style": "solid"}
+      ]
+    }
+  }
+]

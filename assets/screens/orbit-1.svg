@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2d1b3b" />
+      <stop offset="1" stop-color="#0b0e14" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#g)" />
+  <rect x="60" y="60" width="520" height="240" rx="16" fill="rgba(255,255,255,0.06)" />
+  <text x="80" y="120" fill="#fbe77b" font-size="24" font-family="Space Grotesk, sans-serif">Echoes of Orbit</text>
+  <text x="80" y="165" fill="#ffffff" opacity="0.7" font-size="15" font-family="Space Grotesk, sans-serif">Orbital Station</text>
+</svg>

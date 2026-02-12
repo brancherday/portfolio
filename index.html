@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>Grigorii Nikolaenkov</title>
+    <meta
+      name="description"
+      content="C++ portfolio focused on real-time systems, rendering, and interactive graphics projects."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Literata:wght@300;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-a" aria-hidden="true"></div>
+    <div class="bg-orb orb-b" aria-hidden="true"></div>
+    <div class="bg-grid" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="brand" data-site="brand">Grigorii Nikolaenkov</div>
+      <nav class="site-nav">
+        <a href="#about" data-site="nav_about">About</a>
+        <a href="#projects" data-site="nav_projects">Projects</a>
+        <a href="#contact" data-site="nav_contact">Contact</a>
+      </nav>
+      <a class="btn btn-outline" href="#contact" data-site="cv_label">Contact</a>
+    </header>
+
+    <main>
+      <section class="hero" id="top">
+        <div class="hero-text">
+          <h1 data-site="hero_title">Hey there! I'm Grigorii Nikolaenkov.</h1>
+          <p class="lead" data-site="hero_lead">
+            I'm a C++ developer focused on real-time systems, graphics, and
+            performance-oriented software design, and I'm also interested in
+            gameplay programming.
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="#projects" data-site="hero_primary_cta">View projects</a>
+            <a class="btn btn-ghost" href="#contact" data-site="hero_secondary_cta">Contact</a>
+          </div>
+          <div class="hero-stats" data-site-list="hero_stats"></div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-top">
+            <p data-site="hero_card_label">Currently</p>
+            <span data-site="hero_card_title">C++ Systems & Graphics</span>
+          </div>
+          <div class="hero-card-body">
+            <p data-site="hero_card_copy">
+              Building practical C++ software with a focus on rendering,
+              performance, and clear architecture.
+            </p>
+            <div class="pill-row" data-site-list="hero_pills"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="section-header">
+          <h2 data-site="about_title">About me</h2>
+        </div>
+        <div class="about-grid" data-site-list="about_cards"></div>
+      </section>
+
+      <section class="projects" id="projects">
+        <div class="section-header">
+          <h2 data-site="projects_title">Projects</h2>
+          <p data-site="projects_subtitle">Selected C++ work across gameplay, real-time graphics, and interactive systems.</p>
+        </div>
+
+        <div class="project-carousel" data-carousel>
+          <button class="carousel-btn prev" type="button" aria-label="Previous project">
+            ‹
+          </button>
+          <div class="project-track" data-track></div>
+          <button class="carousel-btn next" type="button" aria-label="Next project">
+            ›
+          </button>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="section-header">
+          <h2 data-site="contact_title">Contact</h2>
+          <p data-site="contact_subtitle">Let's connect and talk about C++ software, gameplay, graphics, and systems.</p>
+        </div>
+        <div class="contact-card">
+          <div>
+            <h3 data-site="contact_card_title">Let's Connect!</h3>
+            <p data-site="contact_card_copy">
+              Feel free to reach out. I'm open to C++ software roles,
+              graphics work, and technical collaboration.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a class="btn" href="mailto:hello@example.com" data-site="contact_email">hello@example.com</a>
+            <div class="socials" data-site-list="contact_socials"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p data-site="footer_copy">© Grigorii Nikolaenkov.</p>
+      <a href="#top" data-site="footer_back_to_top">Back to top</a>
+    </footer>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox-close" aria-label="Close">✕</button>
+      <img class="lightbox-image" alt="" />
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

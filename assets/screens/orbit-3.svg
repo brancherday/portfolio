@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0e14" />
+      <stop offset="1" stop-color="#173a5f" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#g)" />
+  <rect x="80" y="80" width="480" height="200" rx="20" fill="rgba(0,209,255,0.12)" />
+  <text x="100" y="140" fill="#fbe77b" font-size="22" font-family="Space Grotesk, sans-serif">VR Interaction</text>
+  <text x="100" y="180" fill="#ffffff" opacity="0.7" font-size="15" font-family="Space Grotesk, sans-serif">Spatial Audio Cue</text>
+</svg>

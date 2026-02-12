@@ -1,0 +1,62 @@
+{
+  "brand": "Grigorii Nikolaenkov",
+  "nav": {
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "cv_label": "Contact",
+  "hero": {
+    "title": "Hi, I'm Grigorii Nikolaenkov.",
+    "lead": "I am a graduate in Computer Games and Graphics from Czech Technical University in Prague. I build C++ software with a focus on real-time systems, rendering, performance, and clear architecture, and I am also interested in gameplay-focused development.",
+    "primary_cta": "View projects",
+    "secondary_cta": "Contact",
+    "stats": [
+      { "label": "Education", "value": "Graduated CTU in Prague" },
+      { "label": "Focus", "value": "C++ Systems + Rendering" },
+      { "label": "Stack", "value": "C++, OpenGL, Unreal, Python" }
+    ],
+    "card": {
+      "label": "Open to Work",
+      "title": "C++ Systems & Graphics Developer",
+      "copy": "Recently graduated and currently looking for a full-time position. Interested in C++ software roles, gameplay programming, real-time graphics, and performance-focused systems.",
+      "pills": ["C++", "OpenGL", "Unreal Engine", "Python", "Git", "PostgreSQL", "Podman/Docker"]
+    }
+  },
+  "about": {
+    "title": "About me",
+    "cards": [
+      {
+        "title": "Profile",
+        "copy": "I am a C++ developer focused on systems programming, graphics, and technical implementation. I enjoy solving performance-sensitive problems and building reliable, practical software."
+      },
+      {
+        "title": "Education",
+        "copy": "Graduated in Development of Computer Games and Graphics from Czech Technical University in Prague."
+      },
+      {
+        "title": "Core skills",
+        "copy": "C++, OpenGL, Unreal Engine, Python scripting, Git, PostgreSQL, Podman/Docker."
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "Selected C++ work across gameplay, real-time graphics, and interactive systems."
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Open to C++ software, gameplay, graphics, and game development roles.",
+    "card_title": "Let's Connect",
+    "card_copy": "If you are interested in collaboration, feel free to reach out.",
+    "email": "grigoriinikolaenkov@gmail.com",
+    "socials": [
+      { "label": "GitHub", "url": "https://github.com/brancherday" },
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/grigorii-nikolaenkov-a05439352/"}
+    ]
+  },
+  "footer": {
+    "copy": "© Grigorii Nikolaenkov.",
+    "back_to_top": "Back to top"
+  }
+}
