@@ -297,6 +297,7 @@ main {
   --card-gap: clamp(20px, 2.2vw, 34px);
   display: flex;
   gap: var(--card-gap);
+  touch-action: pan-y;
   will-change: transform;
   transition: transform 0.34s cubic-bezier(0.22, 0.61, 0.36, 1);
   padding-inline: calc((100% - var(--card-width)) / 2);
@@ -633,7 +634,9 @@ main {
   }
 
   .carousel-btn {
-    display: none;
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
   }
 
   .project-track {

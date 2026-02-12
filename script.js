@@ -286,9 +286,15 @@ function initCarousel(initialProjectId = null) {
       return first.offsetWidth + gap;
     };
     const transitionValue = "transform 0.34s cubic-bezier(0.22, 0.61, 0.36, 1)";
+    const swipeThreshold = 44;
 
     let index = initialOriginalIndex >= 0 ? initialOriginalIndex + 1 : 1;
     let animating = false;
+    let touchStartX = 0;
+    let touchStartY = 0;
+    let touchDeltaX = 0;
+    let touchDeltaY = 0;
+    let touchActive = false;
 
     const setActiveState = () => {
       const slides = getSlides();
@@ -359,6 +365,47 @@ function initCarousel(initialProjectId = null) {
       if (clickedIndex === -1 || clickedIndex === index) return;
       event.preventDefault();
       move(clickedIndex > index ? 1 : -1);
+    });
+
+    // Mobile swipe navigation.
+    track.addEventListener(
+      "touchstart",
+      (event) => {
+        if (event.touches.length !== 1) return;
+        const touch = event.touches[0];
+        touchStartX = touch.clientX;
+        touchStartY = touch.clientY;
+        touchDeltaX = 0;
+        touchDeltaY = 0;
+        touchActive = true;
+      },
+      { passive: true },
+    );
+
+    track.addEventListener(
+      "touchmove",
+      (event) => {
+        if (!touchActive || event.touches.length !== 1) return;
+        const touch = event.touches[0];
+        touchDeltaX = touch.clientX - touchStartX;
+        touchDeltaY = touch.clientY - touchStartY;
+        if (Math.abs(touchDeltaX) > Math.abs(touchDeltaY) + 6) {
+          event.preventDefault();
+        }
+      },
+      { passive: false },
+    );
+
+    track.addEventListener("touchend", () => {
+      if (!touchActive) return;
+      if (Math.abs(touchDeltaX) > Math.abs(touchDeltaY) && Math.abs(touchDeltaX) >= swipeThreshold) {
+        move(touchDeltaX > 0 ? -1 : 1);
+      }
+      touchActive = false;
+    });
+
+    track.addEventListener("touchcancel", () => {
+      touchActive = false;
     });
 
     window.addEventListener("resize", () => {
